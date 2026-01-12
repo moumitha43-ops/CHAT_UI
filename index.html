@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Velora Chat</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="profile">
+        <img src="https://i.pravatar.cc/100?img=12" alt="Me">
+        <span class="status online"></span>
+      </div>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search chats..." />
+      </div>
+
+      <div class="chat-list">
+        <div class="chat-card active">
+          <img src="https://i.pravatar.cc/100?img=32" />
+          <div class="chat-info">
+            <h4>Aarav</h4>
+            <p>Did you check the UI?</p>
+          </div>
+          <div class="chat-meta">
+            <span class="time">18:42</span>
+            <span class="badge">2</span>
+          </div>
+        </div>
+
+        <div class="chat-card">
+          <img src="https://i.pravatar.cc/100?img=45" />
+          <div class="chat-info">
+            <h4>Sneha</h4>
+            <p>Looks amazing 🔥</p>
+          </div>
+          <div class="chat-meta">
+            <span class="time">17:10</span>
+          </div>
+        </div>
+
+        <div class="chat-card">
+          <img src="https://i.pravatar.cc/100?img=18" />
+          <div class="chat-info">
+            <h4>Rohit</h4>
+            <p>Let’s deploy tonight</p>
+          </div>
+          <div class="chat-meta">
+            <span class="time">16:02</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+   <main class="chat-window">
+      <header class="chat-header">
+        <div class="user">
+          <img src="https://i.pravatar.cc/100?img=32" />
+          <div>
+            <h3>Aarav</h3>
+            <span class="online-text">Online</span>
+          </div>
+        </div>
+        <div class="actions">
+          <button>📞</button>
+          <button>🎥</button>
+          <button>⋮</button>
+        </div>
+      </header>
+
+      <section class="messages">
+        <div class="message received">
+          <p>Did you finish the chat UI?</p>
+          <span class="msg-time">18:40</span>
+        </div>
+
+        <div class="message sent">
+          <p>Yes! Just adding micro-interactions ✨</p>
+          <span class="msg-time">18:41</span>
+        </div>
+
+        <div class="message received">
+          <p>Awesome, can’t wait to see it</p>
+          <span class="msg-time">18:42</span>
+        </div>
+
+        <div class="typing">
+          <span></span><span></span><span></span>
+        </div>
+      </section>
+
+      <footer class="input-bar">
+        <button class="icon">😊</button>
+        <button class="icon">📎</button>
+        <input type="text" placeholder="Type a message..." />
+        <button class="send">➤</button>
+      </footer>
+    </main>
+
+  </div>
+</body>
+</html>
